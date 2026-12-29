@@ -1,0 +1,74 @@
+
+CHECKPOINT: Early (500 steps)
+LANGUAGE: English
+
+GREEDY DECODING:
+The future of artificial intelligence اور اور the اور the the اور اور اور the the اور the اور اور the the اور اور اور اور the the اور اور اور the اور the the
+
+SAMPLED DECODING:
+The future of artificial intelligence میں the کا in: ان (Allah ہو of to تو will سے کے ہے to کر اس to Allah (کو that they تم to the ہے کا نہیں 
+
+----------------------------------------
+
+
+CHECKPOINT: Early (500 steps)
+LANGUAGE: Urdu
+
+GREEDY DECODING:
+مصنوعی ذہانت کا مستقبل the اور the the اور the the the اور اور اور the the اور the the اور the اور the اور the اور the اور اور اور اور the اور
+
+SAMPLED DECODING:
+مصنوعی ذہانت کا مستقبل ہےے کو سے ہے نے کا کو (یہ to نہیں you نے the (یعنی میں will کے you of وہ سے کی کر کی ہیں تم اور جو 
+
+----------------------------------------
+
+
+CHECKPOINT: Middle (2500 steps)
+LANGUAGE: English
+
+GREEDY DECODING:
+The future of artificial intelligence the of the of the of of the of of the of the of the of the earth.
+اور ہم نے ہم نے نے اس کے لئے سے اس 
+
+SAMPLED DECODING:
+The future of artificial intelligences the gon of of of All, them and the of the cat people in the ved Allah people deviled and the of people, (God that
+
+----------------------------------------
+
+
+CHECKPOINT: Middle (2500 steps)
+LANGUAGE: Urdu
+
+GREEDY DECODING:
+مصنوعی ذہانت کا مستقبل اور اس کے لئے لئے سے ہے اور وہ اس کے لئے لئے ہے اور اس کے لئے میں سے اور اس کے لئے کے لئے ساتھ سے ہے اور
+
+SAMPLED DECODING:
+مصنوعی ذہانت کا مستقبلوں کی یہ ہیں ان ہیں اور وہ خدا پر کیا ہو ہے ان کو اور اللہ کے لوگ تو (ت نہ (اس سے طرف) (اور اس کے 
+
+----------------------------------------
+
+
+CHECKPOINT: Final (5000 steps)
+LANGUAGE: English
+
+GREEDY DECODING:
+The future of artificial intelligence the of the earth and the of the earth of the of the earth of the earth of the earth of the of the earth.
+اور ہم نے ان 
+
+SAMPLED DECODING:
+The future of artificial intelligence that a c a (Jefed from his Lord to them. But are s with his from his and and drit.
+پھر اس پر اور وہ لوگ
+
+----------------------------------------
+
+
+CHECKPOINT: Final (5000 steps)
+LANGUAGE: Urdu
+
+GREEDY DECODING:
+مصنوعی ذہانت کا مستقبل ہے اور اس کے لئے اس کے لئے ان کے لئے سے پہلے ہے اور اس کے لئے اس سے (بھی) (صلی ہے اور وہ ان کے لئے
+
+SAMPLED DECODING:
+مصنوعی ذہانت کا مستقبل ہے وہ ان میں آ ہے کہ وہ تم جو انہیں سے پہلے تم کو اُن کے لئے ان کی تھی کہ تم ایمان کی اور وه اس کو
+
+----------------------------------------
